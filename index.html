@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Макет (не официальный сайт): банкеты, «Инсар»</title>
+<meta name="description" content="Макет-предложение для ресторана «Инсар». Не официальный сайт: заявки никуда не отправляются.">
+<meta property="og:title" content="Макет (не официальный сайт): банкеты, «Инсар»">
+<meta property="og:description" content="Макет-предложение для ресторана «Инсар». Не официальный сайт: заявки никуда не отправляются.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Playfair+Display:wght@600;800&display=swap">
+<style>
+:root{--bg:#f6efe3;--card:#fffaf1;--ink:#1f2a27;--muted:#5c665f;--teal:#0f4c46;--teal-2:#0a3833;--clay:#b4502b;--gold:#d9a441;--line:#e3d6c0;--r:14px;--wrap:1120px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.55 "Golos Text",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.1}
+h2{font-size:clamp(28px,4vw,44px);margin-bottom:28px}
+.wrap{width:min(var(--wrap),100% - 32px);margin-inline:auto}
+.demo{position:sticky;top:0;z-index:10;background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.preview{white-space:pre-line;background:#e7f6d9;border-radius:12px;padding:16px}
+header{background:var(--teal);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{font:800 22px "Playfair Display",Georgia,serif}
+nav{display:flex;gap:24px}
+nav a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid var(--clay);background:var(--clay);color:#fff;font:700 16px "Golos Text",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.6)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding:64px 0 88px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);margin-bottom:20px}
+.hero p{font-size:19px;max-width:46ch;color:#dbe8e4;margin-bottom:32px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.tunduk{width:100%;max-width:380px;justify-self:end;color:var(--gold)}
+.band{height:18px;background:repeating-linear-gradient(135deg,var(--clay) 0 18px,var(--gold) 18px 36px,var(--teal-2) 36px 54px)}
+section{padding:72px 0;scroll-margin-top:76px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--teal);background:transparent;color:var(--teal);font:500 16px "Golos Text",system-ui,sans-serif;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--teal);color:#fff}
+.menu{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;list-style:none}
+.menu li{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.menu span{flex:1}
+.menu b{white-space:nowrap;color:var(--clay)}
+.note{color:var(--muted);font-size:14px;margin-top:16px}
+.book{background:var(--teal-2);color:#fff}
+.book .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.book .lead{color:#cfe0dc}
+form{background:var(--card);color:var(--ink);border-radius:var(--r);padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-weight:500;font-size:14px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid #c9bba3;border-radius:10px;background:#fff;color:var(--ink);font:16px "Golos Text",system-ui,sans-serif}
+textarea{min-height:88px;resize:vertical}
+.full{grid-column:1/-1}
+.err{color:#a1261a;font-weight:400;min-height:1em}
+.hall{font-weight:500;color:var(--teal)}
+[aria-invalid="true"]{border-color:#a1261a}
+.sum{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline;padding:14px 0;border-top:1px dashed #c9bba3}
+.sum strong{font:800 30px "Playfair Display",Georgia,serif;color:var(--teal)}
+footer{padding:48px 0 110px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}
+footer a{color:var(--teal);display:inline-flex;min-height:44px;align-items:center}
+.bar{display:none}
+@media (max-width:860px){
+  nav{display:none}
+  .hero .wrap,.book .wrap{grid-template-columns:1fr;gap:32px}
+  .hero .wrap{padding:44px 0 56px}
+  .tunduk{display:none}
+  .grid{grid-template-columns:1fr 1fr}
+  .menu{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto 0 0 0;padding:10px 12px;background:var(--card);border-top:1px solid var(--line);z-index:5}
+  .bar .ghost{color:var(--teal);border-color:var(--teal)}
+}
+@media (max-width:520px){.grid,form{grid-template-columns:1fr}header .btn{display:none}.actions .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="demo">Это <b>не официальный сайт</b> «Инсара», а макет-предложение. Меню и цены выдуманы, заявки никуда не отправляются.</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" style="color:#fff;text-decoration:none">Инсар</a>
+    <nav aria-label="Разделы"><a href="#events">Банкеты</a><a href="#menu">Меню</a><a href="#contacts">Контакты</a></nav>
+    <a class="btn" href="#book">Забронировать зал</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Той и банкеты в ресторане <span style="white-space:nowrap">«Инсар»</span></h1>
+      <p>Национальная, уйгурская и европейская кухня. VIP-залы, малый зал и банкетный зал до 280 гостей. В настоящей версии заявка гостя приходит в WhatsApp.</p>
+      <div class="actions">
+        <a class="btn" href="#book">Забронировать зал</a>
+        <a class="btn ghost" href="#menu">Посмотреть меню</a>
+      </div>
+    </div>
+    <svg class="tunduk" viewBox="0 0 200 200" fill="none" stroke="currentColor" aria-hidden="true">
+      <circle cx="100" cy="100" r="96" stroke-width="3"/>
+      <circle cx="100" cy="100" r="62" stroke-width="7"/>
+      <path stroke-width="4" d="M55 58Q100 92 145 58M42 80Q100 118 158 80M58 142Q100 108 142 142M58 55Q92 100 58 145M80 42Q118 100 80 158M142 55Q108 100 142 145"/>
+      <path stroke-width="2" d="M100 4v34M100 162v34M4 100h34M162 100h34M32 32l24 24M144 144l24 24M168 32l-24 24M56 144l-24 24"/>
+    </svg>
+  </div>
+</div>
+<div class="band" aria-hidden="true"></div>
+
+<section id="events">
+  <div class="wrap">
+    <h2>Какие мероприятия проводим</h2>
+    <div class="grid">
+      <article class="card"><h3>Свадьба</h3><p>Той и кыз узатуу в банкетном зале на 200–280 гостей.</p></article>
+      <article class="card"><h3>Шерине</h3><p>Встреча своих в кабинке или VIP-зале на 10–40 человек.</p></article>
+      <article class="card"><h3>Корпоратив</h3><p>Ужин для команды с заранее согласованным меню и суммой.</p></article>
+      <article class="card"><h3>Куран окутуу</h3><p>Стол к назначенному часу в малом зале на 40–100 человек.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="menu" style="padding-top:0">
+  <div class="wrap">
+    <h2>Меню</h2>
+    <div class="tabs" role="group" aria-label="Категории меню"></div>
+    <ul class="menu" aria-live="polite"></ul>
+    <p class="note">Пример наполнения. Настоящие блюда, цены и фото подставим из меню заведения.</p>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div>
+      <h2>Заявка на банкет</h2>
+      <p class="lead">Заполните форму, и ниже появится сообщение, которое в настоящей версии получит администратор в WhatsApp.</p>
+    </div>
+    <form novalidate>
+      <label>Ваше имя<input name="name" autocomplete="name" required><span class="err"></span></label>
+      <label>Повод<select name="event"><option>Свадьба</option><option>Шерине</option><option>Корпоратив</option><option>Куран окутуу</option><option>Юбилей</option><option>Другое</option></select></label>
+      <label>Дата<input name="date" type="date" required><span class="err"></span></label>
+      <label>Время<input name="time" type="time" value="18:00" required><span class="err"></span></label>
+      <label>Гостей<input name="guests" type="number" inputmode="numeric" min="10" max="280" value="50" required aria-describedby="hall"><span class="err"></span></label>
+      <label>Стол на гостя<select name="set"><option value="1200">Базовый, 1200 сом</option><option value="1800" selected>Праздничный, 1800 сом</option><option value="2500">Расширенный, 2500 сом</option></select></label>
+      <p class="full hall" id="hall" aria-live="polite"></p>
+      <label class="full">Пожелания<textarea name="note" placeholder="Например: нужен микрофон и детский стол"></textarea></label>
+      <div class="full sum"><span>Примерная сумма (демо-цены)</span><strong id="total"></strong></div>
+      <button class="btn full" type="submit">Показать, какое сообщение придёт</button>
+      <output class="full preview" hidden></output>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer id="contacts">
+  <div class="wrap">
+    <div><h3>Инсар</h3><p>Ресторан и банкетный зал, Бишкек<br>ул. Курманджан Датки, 99. Часы работы уточняются у заведения</p></div>
+    <div><p>Кнопка WhatsApp появится в настоящей версии.</p></div>
+  </div>
+</footer>
+
+<div class="bar"><a class="btn ghost" href="#menu">Меню</a><a class="btn" href="#book">Забронировать</a></div>
+
+<script>
+const MENU = {
+  'Национальная': [['Бешбармак',450],['Плов',320],['Куурдак',480],['Манты, 5 штук',280],['Боорсоки',120]],
+  'Уйгурская': [['Лагман гуйру',320],['Босо лагман',350],['Дапанджи',900],['Ганфан',340],['Самса с мясом',110]],
+  'Европейская': [['Салат «Цезарь»',330],['Оливье',220],['Мясная нарезка',450],['Картофель по-деревенски',180]],
+  'Чай и напитки': [['Чайник зелёного чая',100],['Чай по-киргизски с молоком',180],['Компот, 1 литр',250]]
+};
+
+const tabs = document.querySelector('.tabs');
+const list = document.querySelector('.menu');
+function show(cat){
+  list.replaceChildren(...MENU[cat].map(([name, price]) => {
+    const li = document.createElement('li');
+    const title = document.createElement('span');
+    const cost = document.createElement('b');
+    title.textContent = name;
+    cost.textContent = price + ' сом';
+    li.append(title, cost);
+    return li;
+  }));
+  for (const b of tabs.children) b.setAttribute('aria-pressed', b.textContent === cat);
+}
+for (const cat of Object.keys(MENU)){
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.textContent = cat;
+  b.onclick = () => show(cat);
+  tabs.append(b);
+}
+show('Национальная');
+
+const form = document.querySelector('form');
+const f = form.elements;
+const pad = n => String(n).padStart(2, '0');
+const now = new Date();
+f.date.min = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+
+const hall = () => {
+  const n = Number(f.guests.value);
+  if (!Number.isInteger(n) || n < 10 || n > 280) return '';
+  return n <= 40 ? 'VIP-зал' : n <= 100 ? 'Малый зал' : 'Банкетный зал';
+};
+
+const money = n => n.toLocaleString('ru-RU') + ' сом';
+const total = () => Math.max(0, Number(f.guests.value) || 0) * Number(f.set.value);
+const update = () => {
+  document.getElementById('total').textContent = money(total());
+  document.getElementById('hall').textContent = hall() && `Подойдёт: ${hall()}`;
+};
+form.addEventListener('input', update);
+form.addEventListener('input', () => form.querySelector('.preview').hidden = true);
+update();
+
+const RULES = {
+  name: v => v.trim() ? '' : 'Напишите имя',
+  date: v => !v ? 'Выберите дату' : v < f.date.min ? 'Эта дата уже прошла' : '',
+  time: v => v ? '' : 'Укажите время',
+  guests: v => Number.isInteger(Number(v)) && v >= 10 && v <= 280 ? '' : 'От 10 до 280 гостей'
+};
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  let first = null;
+  for (const [key, rule] of Object.entries(RULES)){
+    const field = f[key];
+    const message = rule(field.value);
+    field.setAttribute('aria-invalid', Boolean(message));
+    field.parentElement.querySelector('.err').textContent = message;
+    if (message && !first) first = field;
+  }
+  if (first) return first.focus();
+
+  const date = f.date.value.split('-').reverse().join('.');
+  const preview = form.querySelector('.preview');
+  preview.textContent = [
+    'Здравствуйте! Хочу забронировать банкет.',
+    `Имя: ${f.name.value.trim()}`,
+    `Повод: ${f.event.value}`,
+    `Дата и время: ${date}, ${f.time.value}`,
+    `Гостей: ${f.guests.value}`,
+    `Зал: ${hall()}`,
+    `Стол: ${f.set.selectedOptions[0].text}`,
+    `Примерно: ${money(total())}`,
+    f.note.value.trim() && `Пожелания: ${f.note.value.trim()}`
+  ].filter(Boolean).join('\n');
+  preview.hidden = false;
+  preview.scrollIntoView({block: 'nearest'});
+});
+</script>
+</body>
+</html>
